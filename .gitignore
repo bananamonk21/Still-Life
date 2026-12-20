@@ -1,0 +1,31 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.local.json
+secrets/
+supabase/.temp/
+supabase/.branches/
+
+# Studio places, recovery files and exports
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+*.lock
+*.auto-recovery*
+*.csv
+*.log
+*.dump
+*.bak
+*.zip
+
+# Local tools
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/

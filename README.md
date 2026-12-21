@@ -5,6 +5,8 @@
 
 [![Still Life. A marble statue leans over a player facing a portrait in a dimly lit gallery.](assets/gallery.png)](https://www.roblox.com/games/94532746720517/Still-Life)
 
+**[▶ Watch Gameplay Showcase](https://youtu.be/Zel82VDxQJY)**
+
 You have three portraits left to catalogue. The statue moves whenever you look away. You can freeze it with a glance, but to send it back to its pedestal, you have to let it get close.
 
 ## How to play
